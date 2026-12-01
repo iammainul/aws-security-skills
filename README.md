@@ -14,6 +14,7 @@ Cursor Agent Skills for an AWS Cloud Security Posture Assessment (CSPA). Explici
 | `aws-cspa-cis` | CIS AWS Foundations. Default id `cis_5.0_aws`. |
 | `aws-cspa-well-architected` | Well-Architected Security Pillar. |
 | `aws-cspa-review` | Runs connection, permissions, inventory, then the Prowler review you ask for. |
+| `aws-cspa-report` | Dashboard-style Excel workbook, Word report, and executive summary from a Prowler scan. |
 
 Shared loader: `skills/_shared/aws_creds.py`. Keep `_shared` beside the skill folders.
 
@@ -31,7 +32,7 @@ cp -R skills/. ~/.cursor/skills/
 
 Project skills: copy the same folders into `.cursor/skills/` in a repo.
 
-Python dependency for the check scripts: `python -m pip install -r requirements.txt` (`boto3`). Prowler itself runs from Docker.
+Python dependencies: `python -m pip install -r requirements.txt` (`boto3`, `openpyxl`, `python-docx`). Prowler itself runs from Docker.
 
 ## Credentials
 

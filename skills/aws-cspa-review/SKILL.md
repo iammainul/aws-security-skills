@@ -25,6 +25,6 @@ CSPA means Cloud Security Posture Assessment. Default framework is AWS Foundatio
    - Well-Architected Security Pillar: follow `aws-cspa-well-architected`
    - Full CSPA: one Prowler run with all three `--compliance` flags, then write three short sections
 5. Recommendations come from Prowler remediation text, ordered by severity. Do not add write or admin changes that the finding does not ask for.
-6. Keep scan files under `output/` and out of git. Chat summary: account, regions, fail counts, top findings, ordered fixes. Leave ARNs out unless asked.
+6. Follow `aws-cspa-report` to write the Excel dashboard, Word report, and executive summary. Keep scan files and those reports under `output/` and out of git. In chat, give the three file paths plus the posture line. Leave ARNs out unless asked.
 
 Skill scripts live next to each other under `skills/` so the folder can be copied as one pack.
