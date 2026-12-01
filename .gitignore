@@ -1,0 +1,15 @@
+# Credentials and local scan output. Never commit these.
+*.csv
+*accessKeys*
+*credentials*
+.env
+.env.*
+output/
+**/output/
+prowler-output/
+_*.json
+*.ocsf.json
+__pycache__/
+*.pyc
+.venv/
+venv/
